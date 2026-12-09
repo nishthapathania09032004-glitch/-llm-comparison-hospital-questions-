@@ -1,7 +1,7 @@
 # Which AI Should a Hospital Trust? Claude vs ChatGPT vs Gemini 
 **Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School 
 | Day 1 
-**Author:** [Your Name] | [Month Year] 
+**Author:** [Nishtha] | [12/2026] 
  
 ## The problem 
 Hospital managers now ask AI tools for advice. But which tool can they trust? I 
